@@ -1,0 +1,14 @@
+[package]
+name = "gaussian-eisenstein"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Exact Gaussian and Eisenstein integer arithmetic with UFD prime factorization and norm certificates"
+repository = "https://github.com/SuperInstance/gaussian-eisenstein"
+homepage = "https://github.com/SuperInstance/gaussian-eisenstein"
+documentation = "https://docs.rs/gaussian-eisenstein"
+keywords = ["gaussian-integers","eisenstein","factorization","number-theory"]
+categories = ["algorithms","mathematics"]
+readme = "README.md"
+
+[dependencies]
