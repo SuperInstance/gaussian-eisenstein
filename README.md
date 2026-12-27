@@ -8,7 +8,7 @@
 - Primality: norm is a rational prime (deterministic Miller–Rabin for u64), or associate of an inert rational prime.
 - Factorization: factor the norm over ℤ, lift each rational prime to prime(s) above it, divide exactly. Canonical associates (first-quadrant / a>0,b≥0 sector).
 
-## Worked example (measured, ProArt)
+## Worked example (measured, ProArt + Thor identical)
 ```
 65 = (2+i)(1+2i)(3+2i)(2+3i) in Z[i]; 3+4i = (2+i)^2; 7 = (1+3w)(3+w) in Z[w] (norm 49); 10+5w = (1+2w)(5) with 5 inert. Grid certificates: all Gaussian z in +-30^2 and Eisenstein in +-20^2 factor-multiply-back + norm product exact.
 ```
