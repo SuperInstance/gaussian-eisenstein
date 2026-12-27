@@ -23,4 +23,20 @@ SCOUTING.md (crates.io verified 2026-12-27): `gaussiant` 14k dl, last 2022; Eise
 ## Synergy
 Exact-arithmetic family with pslq-stern-brocot; Eisenstein integers underlie A₂ lattice quantization in the fleet's sheaf/spectral work. Siblings in multivalued-logic README.
 
+## Not this? Look next
+
+- Need rational approximation or integer relations among reals (π≈355/113, 2·ln2−ln4=0)? Use [pslq-stern-brocot](https://github.com/SuperInstance/pslq-stern-brocot) — this crate factors elements of ℤ[i]/ℤ[ω] exactly and never approximates a real number.
+- Need general complex arithmetic with floats? Not here: coordinates are `i64`, decisions are exact, floats only seed a search whose result is verified exactly. Overflow beyond i64 coordinates is refused by the type, not handled.
+- Need lattice quantization (A₂) itself? This crate supplies the Eisenstein arithmetic underneath; it contains no quantizer/codec — see [entropy-codec](https://github.com/SuperInstance/entropy-codec) for the coding side.
+
+## Goes with
+
+Recipe: measured constant → [pslq-stern-brocot](https://github.com/SuperInstance/pslq-stern-brocot) `pslq` finds an integer relation → if the relation lives in ℤ[i]/ℤ[ω], factor it here and ship the multiply-back certificate. Exact-arithmetic pair: both crates return checkable certificates (`None`/refusal over fabrication).
+
+## Help improve / expand
+
+- Pollard-rho norm factorization to replace trial division (documented ceiling ~10¹² norms): done when grid certificates (±30 Gaussian, ±20 Eisenstein) still pass and a large-norm timing is measured, not claimed.
+- gcd / HNF API: state canonical-associate convention in the signature docs; test gcd divides both inputs exactly.
+- Any factorization whose factors do not multiply back to an associate of the input is a bug — file it with the input.
+
 MIT. Zero dependencies.

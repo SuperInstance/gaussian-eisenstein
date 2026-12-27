@@ -1,6 +1,6 @@
 [package]
 name = "gaussian-eisenstein"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 description = "Exact Gaussian and Eisenstein integer arithmetic with UFD prime factorization and norm certificates"
